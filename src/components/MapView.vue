@@ -63,7 +63,7 @@ const initMap = async () => {
 
     // 计算中心点 (取第一个点作为初始中心，或根据所有点计算包围盒)
     const centerLngLat = new T.LngLat(118.650000, 37.600000);
-    mapInstance.centerAndZoom(centerLngLat, 6);
+    mapInstance.centerAndZoom(centerLngLat, 10);
 
     // 允许鼠标滚轮缩放
     mapInstance.enableScrollWheelZoom();
